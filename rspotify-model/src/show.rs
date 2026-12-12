@@ -102,6 +102,7 @@ pub struct SimplifiedEpisode {
     #[deprecated(note = "This `language` field is deprecated and might be \
         removed in the future by Spotify. Please use the languages field \
         instead")]
+    #[serde(default)]
     pub language: String,
     pub languages: Vec<String>,
     pub name: String,
@@ -127,6 +128,7 @@ pub struct FullEpisode {
     #[deprecated(note = "This `language` field is deprecated and might be \
         removed in the future by Spotify. Please use the languages field \
         instead")]
+    #[serde(default)]
     pub language: String,
     pub languages: Vec<String>,
     pub name: String,
